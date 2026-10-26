@@ -1,0 +1,20 @@
+> [!WARNING]
+> This document is part of a new, experimental
+> [gRPC specification](../README.md). It was generated primarily by AI and has not
+> yet been fully reviewed.
+
+# 5. Server
+
+<!-- Sources: doc/PROTOCOL-HTTP2.md, doc/statuscodes.md, doc/compression.md, doc/server_side_auth.md, doc/keepalive.md, A6, A8, A9, A51 -->
+
+This section specifies server-side gRPC behavior: server lifecycle, listening
+addresses, request validation and dispatch, response semantics, server
+interceptors, connection management, and server transports.
+
+## Contents
+
+- [5.1 Server Behavior](server.md): lifecycle, request handling, response semantics, interceptors, connection management
+- [5.2 Server Transports](transports.md)
+  - [HTTP/2 Server Transport](transports/http2.md)
+  - [HTTP/3 Server Transport](transports/http3.md)
+  - [In-Process Server Transport](transports/in-process.md)
